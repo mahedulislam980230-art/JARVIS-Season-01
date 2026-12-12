@@ -2,7 +2,7 @@ import os, json, re, sys
 import requests, feedparser
 
 KEY = os.environ.get("GROQ_API_KEY")
-MODEL = os.environ.get("LLM_MODEL", "llama-3.3-70b-versatile")
+MODEL = os.environ.get("LLM_MODEL", "openai/gpt-oss-120b")
 if not KEY:
     raise SystemExit("Missing GROQ_API_KEY. Add it in GitHub Actions Secrets.")
 
