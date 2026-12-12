@@ -1,0 +1,20 @@
+{
+  "title": "পৃথিবীর বিস্ময়কর তথ্য",
+  "description": "JARVIS Shorts — বাংলা ও ইংরেজিতে তথ্যভিত্তিক অ্যানিমেটেড এক্সপ্লেইনার।",
+  "scenes": [
+    {
+      "title_bn": "পৃথিবীর বিস্ময়কর তথ্য",
+      "title_en": "Amazing facts about Earth",
+      "line_bn": "আমাদের পৃথিবীতে এমন অনেক বিষয় আছে, যা শুনলে অবাক হতে হয়।",
+      "line_en": "Our planet is full of surprising discoveries.",
+      "source_url": "https://science.nasa.gov/"
+    },
+    {
+      "title_bn": "প্রকৃতির অদ্ভুত কৌশল",
+      "title_en": "Nature's clever tricks",
+      "line_bn": "প্রকৃতির নানা প্রাণী ও উদ্ভিদ পরিবেশের সঙ্গে মানিয়ে নিতে অসাধারণ কৌশল ব্যবহার করে।",
+      "line_en": "Plants and animals have remarkable ways to adapt to their environment.",
+      "source_url": "https://www.sciencedaily.com/"
+    }
+  ]
+}

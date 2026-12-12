@@ -1,0 +1,14 @@
+{
+  "name": "jarvis-season-01",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "render": "remotion render src/index.jsx JARVIS output/episode.mp4 --codec h264"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.300",
+    "remotion": "4.0.300",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
